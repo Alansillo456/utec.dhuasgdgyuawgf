@@ -1,47 +1,74 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>pagina de contactos</title>
-<link rel="stylesheet" href="estilo1.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de contactos</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
 
-  </head>
+  <link rel="stylesheet" href="estilo1.css">
+</head>
 
-  <body>
-    <header>
-          <img class="logo" src="./imagenes/momo.jpeg" alt="Logo">
-<h1>Contactos Splinters</h1>
+<body class="pagina-contactos-body">
+  <header id="header" class="header-contactos">
+    <img class="logo" src="./imagenes/momo.jpeg" alt="Logo">
+    <h1 class="titulo-header-contactos">Pagina de contactos</h1>
+    <div class="volver-inicio-header">
+      <a href="index.html">
+        <button type="button" class="btn-volver-boceto">volver al inicio</button>
+      </a>
+    </div>
+  </header>
 
-<div class="sociales">
-  <a target="_blank" href="https://www.instagram.com/?hl=es"> <img class="redes" src="./imagenes/iglogo.jpeg" alt="">
-  <a target="_blank" href="https://www.facebook.com/?hl=es"> <img class="redes" src="./imagenes/facebooklogo.jpeg" alt="">
-  <a target="_blank" href="https://www.youtube.com/"> <img class="redes" src="./imagenes/youtubelogo.jpeg" alt="">
-</div>
+  <main class="contactos-main">
+      <section class="cuadro-contactos">
+        <div class="cuadro-contactos-header">
+          <h1 class="titulo-cuadro-contactos">Contactos</h1>
+        </div>
 
-<nav>
-  <a target="_blank" href="https://www.potrerodigital.org/">Potrero Digital</a>
-</nav>
+        <div class="grilla-redes">
+          <a class="caja-redes" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/al4n.leonel?dmpr=MWpnYTQyejJiZGd2MA==" aria-label="Instagram">
+            <span class="circulo-red circulo-ig">
+              <img class="img-red" src="./imagenes/iglogo2.png" alt="Logo de Instagram">
+            </span>
+            <h2 class="nombre-red">Instagram</h2>
+          </a>
+          <a class="caja-redes" target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@al4n.leonel?_r=1&_t=ZS-9CBcznx1VzA" aria-label="Tiktok">
+            <span class="circulo-red circulo-yt">
+              <img class="img-red" src="./imagenes/tt.jpeg" alt="Logo de YouTube">
+            </span>
+            <h2 class="nombre-red">Tiktok</h2>
+          </a>
+          <a class="caja-redes" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/?hl=es" aria-label="Facebook">
+            <span class="circulo-red circulo-fb">
+              <img class="img-red" src="./imagenes/facebooklogo.jpeg" alt="Logo de Facebook">
+            </span>
+            <h2 class="nombre-red">facebook</h2>
+          </a>
+          <a class="caja-redes" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/" aria-label="YouTube">
+            <span class="circulo-red circulo-yt">
+              <img class="img-red" src="./imagenes/youtubelogo.jpeg" alt="Logo de YouTube">
+            </span>
+            <h2 class="nombre-red">youtube</h2>
+          </a>
+          
+        </div>
 
-      </header>
+        <p class="marca-copyright">Recetas Maestro Splinter S.A.©</p>
+      </section>
+    </main>
 
-  <h1>hshajfhsfafjfj</h1>
+    <footer id="footer" class="footer-contactos">
+        <div class="info-desarrollador">
+          <p class="desarrollador-titulo">Información del desarrollador</p>
+          <p class="desarrollador-autor">Desarrollado por: <strong>Alan Ortiz</strong></p>
+          <h2 class="desarrollador-institucion">POTRERO DIGITAL</h2>
+        </div>
+      </footer>
 
-<footer>
-  <iframe class="coso" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3288.91604447419!2d-58.7849873!3d-34.47965399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc9900140ac503%3A0xd3545d6370aaed37!2sEspacioLosCardales2!5e0!3m2!1ses-419!2sar!4v1796774614753!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <div class="sociales">
-    <a target="_blank" href="https://www.instagram.com/?hl=es"><img class="redes" src="./imagenes/iglogo.jpeg" alt="Instagram"></a>
-    <a target="_blank" href="https://www.facebook.com/?hl=es"><img class="redes" src="./imagenes/facebooklogo.jpeg" alt="Facebook"></a>
-    <a target="_blank" href="https://www.youtube.com/"><img class="redes" src="./imagenes/youtubelogo.jpeg" alt="YouTube"></a>
-  </div>
-
-  <div class="contactos">
-    <h2>correo@ejemplo.com</h2>
-  </div>
-</footer>
-
-
-
-  </body>
+  <script src="./js/script.js"></script>
+</body>
 </html>
